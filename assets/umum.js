@@ -271,7 +271,7 @@ function jawabHtml(j) {
 
 /* Jenis kesalahan: label singkat untuk guru, saran untuk siswa. */
 const JENIS = {
-  lain:      { label: "Salah hitung",               saran: "" },
+  lain:      { label: "Jawaban salah",              saran: "" },
   simpan:    { label: "Salah menyimpan/meminjam",   saran: "Selisihnya pas 10, 100, atau 1000. Periksa lagi saat menyimpan atau meminjam." },
   tanda:     { label: "Tanda negatif terbalik",     saran: "Angkanya sudah tepat, tetapi tandanya terbalik. Perhatikan aturan tanda positif-negatif." },
   urutan:    { label: "Urutan operasi",             saran: "Kerjakan × dan ÷ lebih dulu, baru + dan −." },
@@ -280,7 +280,7 @@ const JENIS = {
   sederhana: { label: "Belum paling sederhana",     saran: "Nilainya sudah benar, tetapi belum paling sederhana. Bagi pembilang dan penyebut dengan FPB-nya." },
   waktu:     { label: "Kehabisan waktu",            saran: "Waktu untuk soal ini sudah habis." },
   kosong:    { label: "Tidak menjawab",             saran: "" },
-  format:    { label: "Tulisan tidak terbaca",      saran: "Tulis jawaban berupa angka, misalnya 12, −5, 3/4, 1 1/2, 0,75, atau 75%." },
+  format:    { label: "Jawaban tidak lengkap",      saran: "Pilih jawaban sesuai petunjuk soal, lalu tekan Jawab." },
   balik_op:  { label: "Operasi tidak dibalik",      saran: "Untuk mencari □, pakai operasi kebalikannya. Contoh: □ + 14 = 29, maka □ = 29 − 14 = 15." },
   konvers:   { label: "Membalik implikasi",         saran: "\"Jika p, maka q\" tidak sama dengan \"Jika q, maka p\". Yang setara adalah kontraposisinya: \"Jika tidak q, maka tidak p\"." },
   invers:    { label: "Menyangkal tanpa membalik",   saran: "\"Jika tidak p, maka tidak q\" belum tentu benar. Ingat: yang setara adalah \"Jika tidak q, maka tidak p\"." },
@@ -291,7 +291,7 @@ const JENIS = {
   bukan_baku:{ label: "Belum notasi baku",          saran: "Nilainya sudah benar, tetapi bilangan di depan harus antara 1 dan 10 (1 ≤ a < 10). Geser komanya dan sesuaikan pangkatnya." },
   pangkat:   { label: "Pangkat 10 salah",           saran: "Bilangan di depan sudah benar. Hitung lagi berapa tempat koma digeser untuk menentukan pangkat 10." },
   tertukar:  { label: "Jawaban tertukar",           saran: "Nilainya sudah benar, tetapi urutannya tertukar. Periksa lagi kotak mana untuk apa." },
-  sebagian:  { label: "Sebagian benar",             saran: "Sebagian jawabanmu sudah benar. Periksa lagi kotak yang lain." },
+  sebagian:  { label: "Sebagian benar",             saran: "Sebagian jawabanmu sudah benar. Baca lagi teksnya dan periksa pilihan yang lain." },
   koma:      { label: "Letak koma salah",           saran: "Angkanya sudah benar, tetapi letak komanya bergeser. Hitung lagi banyaknya angka di belakang koma." },
   persen:    { label: "Persen belum diubah",        saran: "Ubah persen dulu sebelum menghitung: 185% = 1,85 = 185/100." },
   sisa:      { label: "Sisa pembagian salah",       saran: "Hasil baginya sudah tepat. Sisa = yang dibagi − (hasil bagi × pembagi)." },

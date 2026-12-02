@@ -771,9 +771,9 @@ body.lihat .ubah { display: none !important; }
 <main class="bungkus lebar">
   <section id="v-pin" class="kartu pin-kartu">
     <div class="pin-sisi">
-      <div class="simbol" aria-hidden="true"><span style="left:10%;top:12%">+</span><span style="right:14%;top:22%">×</span><span style="left:18%;bottom:20%">÷</span><span style="right:22%;bottom:34%">−</span><span style="left:52%;top:8%;font-size:24px">=</span></div>
+      <div class="simbol" aria-hidden="true"><span style="left:10%;top:12%">A</span><span style="right:14%;top:22%">“</span><span style="left:18%;bottom:20%">?</span><span style="right:22%;bottom:34%">”</span><span style="left:52%;top:8%;font-size:24px">Aa</span></div>
       <div><img src="assets/logo.png" alt="Logo SMA Plus Merdeka Soreang"><div class="sek">SMA Plus Merdeka Soreang</div>
-        <h1>Literasi Bahasa Indonesia</h1><p>Ruang guru untuk melaksanakan dan memantau latihan berhitung kelompoknya.</p></div>
+        <h1>Literasi Bahasa Indonesia</h1><p>Ruang guru untuk melaksanakan dan memantau latihan literasi rombel yang diajarnya.</p></div>
       <ul><li>Buka sesi latihan dengan kode akses</li><li>Perkembangan dan analisis tiap siswa</li><li>Aturan dan tahapan khusus rombel</li></ul>
     </div>
     <div class="pin-form">
@@ -854,14 +854,14 @@ body.lihat .ubah { display: none !important; }
         <div id="g-sebaran-daftar"></div>
       </div>
       <div class="kartu"><h2>Perbandingan rombel</h2><div class="gulir"><table class="tabel" id="t-perkelompok" data-beku="1"></table></div>
-        <p class="redup kecil">Ketuk baris rombel untuk menampilkan ringkasan dan sebarannya di atas. Macet: 3 kali atau lebih mengulang level yang sama, atau 8 kali salah di level itu. Tidak aktif: tidak berlatih sejak pertemuan terakhir kelompoknya (hari pertemuan dari jadwal KBM Data Induk; rombel tanpa jadwal: 7 hari terakhir).</p></div>
+        <p class="redup kecil">Ketuk baris rombel untuk menampilkan ringkasan dan sebarannya di atas. Macet: 3 kali atau lebih mengulang level yang sama, atau 8 kali salah di level itu. Tidak aktif: tidak berlatih sejak pertemuan terakhir rombelnya (hari pertemuan dari jadwal KBM Data Induk; rombel tanpa jadwal: 7 hari terakhir).</p></div>
       </div>
       </div>
       <!-- Per Siswa: tabel siswa -->
       <div id="pk-siswa" class="hidden">
       <div class="kartu">
         <div class="gulir"><table class="tabel" id="t-kelas" data-beku="2"></table></div>
-        <p class="redup kecil">Macet: sudah 3 kali atau lebih memulai ulang level yang sama, atau 8 kali salah di level itu. Tidak aktif: tidak berlatih sejak pertemuan terakhir kelompoknya (hari pertemuan dari jadwal KBM Data Induk; rombel tanpa jadwal: 7 hari terakhir). Ketuk nama untuk melihat analisisnya.</p>
+        <p class="redup kecil">Macet: sudah 3 kali atau lebih memulai ulang level yang sama, atau 8 kali salah di level itu. Tidak aktif: tidak berlatih sejak pertemuan terakhir rombelnya (hari pertemuan dari jadwal KBM Data Induk; rombel tanpa jadwal: 7 hari terakhir). Ketuk nama untuk melihat analisisnya.</p>
       </div>
       </div>
       <!-- Per Kelompok: ringkasan & sebaran kelompok terpilih, lalu perbandingan antarkelompok -->
@@ -1016,7 +1016,7 @@ body.lihat .ubah { display: none !important; }
             <li class="l-umum"><span class="l-no">3</span><div><b>Pengaturan Umum</b><small>diatur admin</small></div><span class="l-isi"><span><small>Aturan</small>Pengaturan Umum</span><span><small>Tahapan</small>urutan Tahapan Level</span></span></li>
           </ol>
         </div>
-        <p class="catatan-seksi"><span>Isian aturan yang tidak diisi profil di atas ikut lapisan di bawahnya, satu per satu. Contoh: profil siswa yang hanya mengubah jumlah soal tetap memakai lama sesi dari kelompoknya. Di dalam tahapan khusus: <b>aturan dasar</b> berlaku di semua langkah, profil <b>langkah</b> berlaku selama siswa di langkah itu, dan profil <b>sesudah tahapan</b> berlaku setelah tahapan berujung "Lanjut" dituntaskan. Profil siswa tetap paling kuat.</span></p>
+        <p class="catatan-seksi"><span>Isian aturan yang tidak diisi profil di atas ikut lapisan di bawahnya, satu per satu. Contoh: profil siswa yang hanya mengubah jumlah soal tetap memakai lama sesi dari rombelnya. Di dalam tahapan khusus: <b>aturan dasar</b> berlaku di semua langkah, profil <b>langkah</b> berlaku selama siswa di langkah itu, dan profil <b>sesudah tahapan</b> berlaku setelah tahapan berujung "Lanjut" dituntaskan. Profil siswa tetap paling kuat.</span></p>
       </section>
       <p id="lapis-buka-p" class="hidden" style="margin:0 0 var(--j4)"><button class="garis kecil" id="lapis-buka">Tampilkan cara sistem memilih aturan dan tahapan</button></p>
 
@@ -1121,13 +1121,13 @@ body.lihat .ubah { display: none !important; }
   <div class="ctl-isi" id="ctl-isi"></div>
 </div>
 
-<script src="assets/umum.js?v=1"></script>
+<script src="assets/umum.js?v=2"></script>
 <script src="assets/rekap.js?v=1"></script>
 <script src="assets/bahas.js?v=2"></script>
 <script src="assets/simpan.js?v=1"></script>
 <script src="assets/kepala-excel.js?v=1"></script>
 <script src="assets/excel.js?v=4"></script>
-<script src="assets/arsip.js?v=1"></script>
+<script src="assets/arsip.js?v=2"></script>
 <script>
 "use strict";
 const KUNCI_PIN = "lit_pin";
@@ -1223,7 +1223,7 @@ const ubinHtml = (a) => a.map(([n, l, ik, cls]) => `<div class="${cls || ""}"><s
 
 /* ----------------------------------------------------------- kemajuan kelas */
 const hariSejak = (iso) => iso ? (Date.now() - new Date(iso)) / 86400000 : Infinity;
-/* MD tidak setiap hari: "aktif" = berlatih sejak pertemuan terakhir kelompoknya
+/* MD tidak setiap hari: "aktif" = berlatih sejak pertemuan terakhir rombelnya
    (r.sejak dari lit_rekap, menurut jadwal KBM Data Induk); kelompok tanpa jadwal
    jatuh ke 7 hari terakhir seperti dulu (6 Oktober 2026). */
 const sejakPertemuan = (r) => r.sejak ? new Date(r.sejak) : new Date(Date.now() - 7 * 864e5);
@@ -1283,7 +1283,7 @@ async function muatKelas(diam) {
 // Pilihan "Semua tingkat 12" (t:12): server diminta semua kelompok, halaman menyaring kelompok tingkat itu.
 const pilTingkat = () => { const v = $("pil-kelas").value; return v.startsWith("t:") ? v.slice(2) : ""; };
 const pilKel = () => pilTingkat() ? "" : $("pil-kelas").value;
-// Baris kelompok terpilih di "Perbandingan kelompok" ikut disorot; bila satu tingkat dipilih, hanya kelompok tingkat itu (9 Nov 2026).
+// Baris kelompok terpilih di "Perbandingan rombel" ikut disorot; bila satu tingkat dipilih, hanya kelompok tingkat itu (9 Nov 2026).
 const tandaiKelompok = () => $("t-perkelompok").querySelectorAll("tr[data-kel]").forEach((tr) => {
   tr.classList.toggle("dipilih", tr.dataset.kel === $("pil-kelas").value);
   tr.hidden = !!pilTingkat() && tingkatNama(tr.dataset.kel) !== pilTingkat();
@@ -1388,7 +1388,7 @@ async function muatPantau(diam) {
   const k = $("pil-kelas").value, t = $("pm-tabel"), r = pmRentang(), daftar = pmKelompokDipilih();
   if (!daftar.length) { PM = null; $("pm-ubin").innerHTML = ""; $("pm-periode").textContent = "";
     t.innerHTML = '<tbody><tr><td class="kosong-data">Siswa tanpa rombel tidak punya pantauan latihan mandiri. Pilih rombel lain.</td></tr></tbody>'; return; }
-  if (diam !== true) t.innerHTML = `<tbody><tr><td class="kosong-data">Memuat${daftar.length > 1 ? ` ${daftar.length} kelompok` : ""}…</td></tr></tbody>`;
+  if (diam !== true) t.innerHTML = `<tbody><tr><td class="kosong-data">Memuat${daftar.length > 1 ? ` ${daftar.length} rombel` : ""}…</td></tr></tbody>`;
   try { const D = await pmAmbilSemua(daftar, r);
     if ($("pil-kelas").value !== k) return;   // kelompok sudah diganti selama memuat
     PM = D; gambarPantau(); }
@@ -1410,7 +1410,7 @@ function gambarPantau() {
   const S = D.siswa.filter((r) => pmSaring(r, sv)), n = (f) => S.filter(f).length;
   const tg = (x, thn) => new Date(x + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "short", ...(thn ? { year: "numeric" } : {}) });
   $("pm-periode").innerHTML = `Periode: <b>${tg(D.dari)} – ${tg(D.sampai, true)}</b> (${D.hari} hari)` + (D.dipotong && PM_PER.kunci !== "smt" ? " · <b>dipotong di awal semester</b>" : "") +
-    (D.gabungan ? ` · <b>${D.n_kelompok} kelompok</b>` : "") +
+    (D.gabungan ? ` · <b>${D.n_kelompok} rombel</b>` : "") +
     (h ? ` · tahapan mandiri: <b>${esc(h.nama)}</b> (${h.n_level} level)` : D.pilihan === "campur" ? " · aturan latihan mandiri berbeda per rombel" : D.pilihan === "bebas" ? " · siswa bebas memilih materi" : D.pilihan === "lama" ? " · aturan lama; ganti di Pengaturan &amp; Tahapan, bagian 3" : " · lanjut dari sesi kegiatan");
   const selesai = n((r) => r.selesai_tahapan), belum = n((r) => r.tahapan_nama && !r.mulai_tahapan && !r.selesai_tahapan), diam = n((r) => !r.n_jawab);
   $("pm-ubin").innerHTML = ubinHtml([[S.length, sv ? `siswa sesuai saringan <span class="dari">dari ${D.siswa.length}</span>` : "siswa", "siswa"], [n((r) => r.online), "sedang berlatih", "aktif", "baik"],
@@ -1419,7 +1419,7 @@ function gambarPantau() {
   const L = S;
   // Tabel bergulir dua arah (10 Nov 2026): judul tetap di atas; No, Nama (dan Kelompok bila gabungan) tetap di kiri.
   $("pm-tabel").dataset.beku = D.gabungan ? "3" : "2";
-  $("pm-tabel").innerHTML = `<thead><tr><th>No</th><th>Nama</th>${D.gabungan ? "<th>Kelompok</th>" : ""}<th>Status</th><th>Posisi mandiri</th><th>Jalur</th><th>Kegiatan</th><th class="angka">Akurasi</th><th class="angka">Level tuntas</th><th class="angka">Waktu</th><th>Terakhir</th></tr></thead><tbody>` +
+  $("pm-tabel").innerHTML = `<thead><tr><th>No</th><th>Nama</th>${D.gabungan ? "<th>Rombel</th>" : ""}<th>Status</th><th>Posisi mandiri</th><th>Jalur</th><th>Kegiatan</th><th class="angka">Akurasi</th><th class="angka">Level tuntas</th><th class="angka">Waktu</th><th>Terakhir</th></tr></thead><tbody>` +
     (L.length ? L.map((r, i) => { const st = pmStatus(r);
       return `<tr class="klik" data-n="${esc(r.nisn)}"><td>${i + 1}</td><td><b>${esc(r.nama)}</b></td>${D.gabungan ? `<td>${esc(r.kelompok)}</td>` : ""}<td><span class="lencana ringkas ${st.c}">${esc(st.t)}</span></td>
         <td class="posisi">${r.posisi ? `<span class="pos-nm">${esc(r.posisi.nama_tingkat)}</span><span class="pos-lv">Level ${r.posisi.level}${r.posisi.selesai ? " · selesai" : ""}</span>` : '<span class="redup">–</span>'}</td>
@@ -1449,7 +1449,7 @@ setInterval(() => { if (SUB === "mandiri" && PM && !PM.gabungan && !document.hid
 $("pm-unduh").onclick = (ev) => jalankanUnduh(ev.currentTarget, async () => {
   if (!PM) throw new Error("Pilih rombel dulu.");
   const D = PM, h = D.tahapan, nama = `Pantau_Mandiri_${potongNama(D.kelompok)}_${tglBerkas()}.xlsx`;
-  await unduhBukuXLSX({ namaBerkas: nama, judulBuku: "Pantau Latihan Mandiri", lembar: [{ nama: "Latihan Mandiri", judul: "Pantau Latihan Mandiri", sub: D.gabungan ? `${D.kelompok} (${D.n_kelompok} kelompok)` : `Rombel ${D.kelompok}`,
+  await unduhBukuXLSX({ namaBerkas: nama, judulBuku: "Pantau Latihan Mandiri", lembar: [{ nama: "Latihan Mandiri", judul: "Pantau Latihan Mandiri", sub: D.gabungan ? `${D.kelompok} (${D.n_kelompok} rombel)` : `Rombel ${D.kelompok}`,
     info: [["Periode", `${D.dari} s.d. ${D.sampai}`], ["Latihan mandiri", h ? `Tahapan ${h.nama} (${h.n_level} level)` : D.pilihan === "campur" ? "Berbeda per rombel" : D.pilihan === "bebas" ? "Bebas memilih materi" : D.pilihan === "lama" ? "Aturan lama" : "Lanjut dari sesi kegiatan"], ["Jumlah siswa", `${D.siswa.length} siswa`]],
     kolom: [{ t: "No", w: 5, rata: "center" }, { t: "Nama", w: 30, tebal: true }, { t: "NISN", w: 13, rata: "center" }, { t: "Rombel", w: 9, rata: "center" }, ...(D.gabungan ? [{ t: "Rombel", w: 11, rata: "center" }] : []), { t: "Status", w: 24 }, { t: "Posisi mandiri", w: 30 },
       { t: "Jalur", w: 24 }, { t: "Tuntas tahapan", w: 10, rata: "center" }, { t: "Hari", w: 7, rata: "center" }, { t: "Soal", w: 8, rata: "center" }, { t: "Akurasi", w: 9, rata: "center", fmt: '0"%"', cf: CF_PERSEN },
@@ -1496,7 +1496,7 @@ function gambarKelas() {
     : bobot(b) - bobot(a) || a.lewat - b.lewat || a.nama.localeCompare(b.nama));
   const semua = !pilKel();
   $("t-kelas").innerHTML = `<thead><tr><th>No</th><th>Nama</th>${semua ? `<th>${MODE_MD ? "Rombel" : "Kelas"}</th>` : ""}<th>Posisi sekarang</th><th title="Letak siswa di urutan level. Level yang dilewati karena asesmen diagnostik ikut terhitung.">Posisi di urutan</th><th class="angka" title="Level yang benar-benar diselesaikan siswa di Literasi Bahasa Indonesia">Level dituntaskan</th>
-    <th class="angka" title="Level tuntas sejak pertemuan terakhir kelompoknya">Tuntas pertemuan terakhir</th><th class="angka">Akurasi</th><th class="angka">Waktu latihan</th><th>Terakhir</th><th title="Latihan di luar sesi rombel, 7 hari terakhir; tidak menaikkan posisi resmi">Latihan mandiri (7 hari)</th><th>Catatan</th></tr></thead><tbody>` +
+    <th class="angka" title="Level tuntas sejak pertemuan terakhir rombelnya">Tuntas pertemuan terakhir</th><th class="angka">Akurasi</th><th class="angka">Waktu latihan</th><th>Terakhir</th><th title="Latihan di luar sesi rombel, 7 hari terakhir; tidak menaikkan posisi resmi">Latihan mandiri (7 hari)</th><th>Catatan</th></tr></thead><tbody>` +
     (R.length ? R.map((r, i) => {
       const ak = r.n_jawab ? Math.round(100 * r.n_benar / r.n_jawab) + "%" : "–";
       return `<tr class="klik" data-n="${esc(r.nisn)}"><td>${i + 1}</td><td><b>${esc(r.nama)}</b></td>${semua ? `<td>${esc(MODE_MD ? r.kelompok || "–" : r.kelas)}</td>` : ""}
@@ -1621,7 +1621,7 @@ $("btn-unduh-rekap").onclick = (ev) => jalankanUnduh(ev.currentTarget, async () 
         r.mandiri && r.mandiri.posisi ? `${r.mandiri.posisi.nama_tingkat} · Level ${r.mandiri.posisi.level}` : "",
         status(r).map((s) => s.t).join(", ")]),
       warnaSel: (b, j) => j === 20 && /Macet|Terkunci|jauh di atas/.test(b[20]) ? { warna: XL.merah, tebal: true } : j === 20 && /Tidak aktif|Akurasi|Tanpa latihan/.test(b[20]) ? { warna: XL.emasTeks } : null,
-      catatan: ["Macet: 3 kali atau lebih memulai ulang level yang sama, atau 8 kali salah di level itu. Tidak aktif: tidak berlatih sejak pertemuan terakhir kelompoknya (hari pertemuan dari jadwal KBM Data Induk; rombel tanpa jadwal: 7 hari terakhir). Pertemuan diikuti: pertemuan yang ada latihannya (sampai sebelum pertemuan berikutnya), sejak kelompoknya mulai. Akurasi: hijau ≥ 80%, kuning 60–79%, merah < 60%."] },
+      catatan: ["Macet: 3 kali atau lebih memulai ulang level yang sama, atau 8 kali salah di level itu. Tidak aktif: tidak berlatih sejak pertemuan terakhir rombelnya (hari pertemuan dari jadwal KBM Data Induk; rombel tanpa jadwal: 7 hari terakhir). Pertemuan diikuti: pertemuan yang ada latihannya (sampai sebelum pertemuan berikutnya), sejak rombelnya mulai. Akurasi: hijau ≥ 80%, kuning 60–79%, merah < 60%."] },
     { nama: "Sebaran Tingkat", judul: "Sebaran Posisi Siswa per Tingkat", sub: `${grup}: ${pilih}`, beku: 0, melintang: false,
       kolom: [{ t: "Urutan", w: 8, rata: "center" }, { t: "Tingkat", w: 34, tebal: true }, { t: "Jumlah level", w: 12, rata: "center" }, { t: "Siswa di tingkat ini", w: 16, rata: "center" }],
       baris: sebaran.concat(tamat ? [["", "Tamat semua tingkat", "", tamat]] : []).concat([["", "Belum pernah masuk", "", R.length - mulai.length]]) },
@@ -1714,7 +1714,7 @@ function gambarDaftar() {
   [...PILIH].forEach((n) => { if (!ada.has(n)) PILIH.delete(n); });
   const semuaDipilih = R.length > 0 && R.every((r) => PILIH.has(r.nisn));
   $("t-daftar").innerHTML = `<thead><tr><th class="pilih ubah"><input type="checkbox" id="dl-semua" ${semuaDipilih ? "checked" : ""} title="Pilih semua yang tampil" aria-label="Pilih semua siswa yang tampil"></th><th>No</th><th>Nama</th><th>NISN</th><th>Rombel</th>${semua && MODE_MD ? "<th>Kelompok</th>" : ""}
-    <th>Status</th><th>Posisi</th><th class="angka" title="Keluar halaman latihan yang dihitung, sejak pertemuan terakhir kelompoknya">Keluar hlm.</th><th></th></tr></thead><tbody>` +
+    <th>Status</th><th>Posisi</th><th class="angka" title="Keluar halaman latihan yang dihitung, sejak pertemuan terakhir rombelnya">Keluar hlm.</th><th></th></tr></thead><tbody>` +
     (R.length ? R.map((r, i) => `<tr class="klik ${PILIH.has(r.nisn) ? "dipilih" : ""}" data-n="${esc(r.nisn)}"><td class="pilih ubah"><input type="checkbox" data-pilih="${esc(r.nisn)}" ${PILIH.has(r.nisn) ? "checked" : ""} aria-label="Pilih ${esc(r.nama)}"></td><td>${i + 1}</td><td><b>${esc(r.nama)}</b></td>
       <td class="nisn">${esc(r.nisn)}</td><td>${esc(r.kelas)}</td>
       ${semua && MODE_MD ? `<td>${esc(r.kelompok || "–")}</td>` : ""}
@@ -1849,14 +1849,14 @@ $("dl-terapkan").onclick = async () => {
   const bagian = [], kerja = [];
   if (ubahJM) { const j = JALUR.find((x) => x.id === +vJM), bebas = vJM === "bebas", lanjut = vJM === "sesi";
     bagian.push(j ? `LATIHAN MANDIRI: pasang tahapan "${j.nama}". Di luar sesi rombel siswa langsung mengikuti tahapan ini mulai dari ${langkahTeks(j.langkah[0])}, dan latihan mandiri yang berjalan ditutup.`
-      : bebas ? "LATIHAN MANDIRI: siswa bebas memilih materi, apa pun pilihan kelompoknya." : lanjut ? "LATIHAN MANDIRI: lanjut dari sesi kegiatan, apa pun pilihan kelompoknya." : "LATIHAN MANDIRI: ikut rombel.");
+      : bebas ? "LATIHAN MANDIRI: siswa bebas memilih materi, apa pun pilihan rombelnya." : lanjut ? "LATIHAN MANDIRI: lanjut dari sesi kegiatan, apa pun pilihan rombelnya." : "LATIHAN MANDIRI: ikut rombel.");
     kerja.push(async () => { await rpc("lit_mandiri_siswa_set", { p_pin: PIN, p_nisn: L.map((x) => x.nisn), p_jenis: "tahapan", p_nilai: j ? { jalur: j.id } : bebas ? { bebas: true } : lanjut ? { lanjut: true } : null }); return "latihan mandiri"; }); }
   if (ubahA) {
     const p = PROFIL.find((x) => x.id === +vA), sudah = L.filter((r) => r.aturan && (!p || r.aturan !== p.nama)).length;
     bagian.push(p
       ? `ATURAN: pasang "${p.nama}" (${ringkasProfil(p)}). Isian lain tetap dari aturan rombel atau Pengaturan Umum.` + (sudah ? ` ${sudah} siswa sebelumnya punya aturan lain; aturan itu diganti.` : "")
-      + (p && L.some((r) => PROFIL_KEL[r.kelompok] === p.id) ? ` ${L.filter((r) => PROFIL_KEL[r.kelompok] === p.id).length} siswa: sama dengan aturan kelompoknya, jadi digabung kembali ke rombel.` : "")
-      : `ATURAN: kembali ke aturan kelompoknya.\n${rincianKelompok(L, aturanKelTeks)}`);
+      + (p && L.some((r) => PROFIL_KEL[r.kelompok] === p.id) ? ` ${L.filter((r) => PROFIL_KEL[r.kelompok] === p.id).length} siswa: sama dengan aturan rombelnya, jadi digabung kembali ke rombel.` : "")
+      : `ATURAN: kembali ke aturan rombelnya.\n${rincianKelompok(L, aturanKelTeks)}`);
     kerja.push(async () => { const r = await rpc("lit_profil_siswa", { p_pin: PIN, p_nisn: L.map((x) => x.nisn), p_profil: p ? p.id : null });
       return p ? `aturan "${p.nama}" untuk ${r.n} siswa` : `aturan ${r.n} siswa ikut rombel`; });
   }
@@ -1869,12 +1869,12 @@ $("dl-terapkan").onclick = async () => {
       kerja.push(async () => { const r = await rpc("lit_set_posisi_banyak", { p_pin: PIN, p_nisn: L.map((x) => x.nisn), p_tingkat: t.value, p_level: +l.value, p_hanya_baru: baru });
         return `mulai dari diatur untuk ${r.diatur} siswa${r.dilewati ? ` (${r.dilewati} dilewati)` : ""}`; });
     } else if (vT === "kelompok") {
-      bagian.push(`TAHAPAN: kembali ke tahapan kelompoknya.\n` + rincianKelompok(L, (k) => TAHAPAN_KEL[k] ? `${tahapanKelTeks(k)}, dipindah ke awal tahapan bila belum di sana` : "urutan Tahapan Level, melanjutkan dari posisinya sekarang"));
+      bagian.push(`TAHAPAN: kembali ke tahapan rombelnya.\n` + rincianKelompok(L, (k) => TAHAPAN_KEL[k] ? `${tahapanKelTeks(k)}, dipindah ke awal tahapan bila belum di sana` : "urutan Tahapan Level, melanjutkan dari posisinya sekarang"));
       kerja.push(async () => { await rpc("lit_jalur_pasang", { p_pin: PIN, p_nisn: L.map((x) => x.nisn), p_jalur: null }); return `tahapan ${n} siswa ikut rombel`; });
     } else {
       const j = JALUR.find((x) => x.id === +vT);
       if (!j) return toast("Pilih tahapan dulu.");
-      bagian.push(`TAHAPAN: pasang "${j.nama}". Siswa langsung ditempatkan di awal tahapan (${langkahTeks(j.langkah[0])}) dan sesi yang sedang berjalan ditutup. Pilihan ini tetap berlaku walau tahapan kelompoknya diganti.` + (L.some((r) => TAHAPAN_KEL[r.kelompok] === j.id) ? ` ${L.filter((r) => TAHAPAN_KEL[r.kelompok] === j.id).length} siswa: sama dengan tahapan kelompoknya, jadi digabung kembali ke rombel.` : ""));
+      bagian.push(`TAHAPAN: pasang "${j.nama}". Siswa langsung ditempatkan di awal tahapan (${langkahTeks(j.langkah[0])}) dan sesi yang sedang berjalan ditutup. Pilihan ini tetap berlaku walau tahapan rombelnya diganti.` + (L.some((r) => TAHAPAN_KEL[r.kelompok] === j.id) ? ` ${L.filter((r) => TAHAPAN_KEL[r.kelompok] === j.id).length} siswa: sama dengan tahapan rombelnya, jadi digabung kembali ke rombel.` : ""));
       kerja.push(async () => { const r = await rpc("lit_jalur_pasang", { p_pin: PIN, p_nisn: L.map((x) => x.nisn), p_jalur: j.id }); return `tahapan "${j.nama}" untuk ${r.dipasang} siswa`; });
     }
   }
@@ -2189,7 +2189,7 @@ $("tr-jeda").onchange = () => {
    menjawab 1–3 soal dengan peluang benar sesuai kemampuannya, dan 5 jawaban
    benar di satu level menuntaskannya. Urutannya sama dengan lit_teratas. */
 const SIM_JEDA = 3;
-const SIM_TINGKAT = ["Penjumlahan Dasar", "Pengurangan Dasar", "Perkalian Dasar", "Pembagian Dasar", "Pecahan Sederhana"];
+const SIM_TINGKAT = ["Informasi Tersurat", "Gagasan Utama dan Simpulan", "Makna Kata dan Ungkapan", "Informasi Tersirat", "Teks Sastra"];
 let SIM = null;
 function mulaiSimulasi() {
   const nama = ["Aditya Pratama", "Bunga Lestari", "Citra Maharani", "Dimas Saputra", "Eka Rahmawati", "Fajar Nugraha",
@@ -2270,7 +2270,7 @@ function gambarInfoKelompok() {
   });
   // Banyak kelompok sekaligus (admin, "Semua kelompok"): dilipat agar tabel siswa tetap dekat
   $("info-kel-isi").innerHTML = kel.length > 3
-    ? `<details class="ik-lipat"${IK_BUKA ? " open" : ""}><summary>Tampilkan aturan dan tahapan ${kel.length} kelompok</summary>${baris.join("")}</details>`
+    ? `<details class="ik-lipat"${IK_BUKA ? " open" : ""}><summary>Tampilkan aturan dan tahapan ${kel.length} rombel</summary>${baris.join("")}</details>`
     : baris.join("");
   // Ingat kotak lipat terbuka/tertutup: isi digambar ulang tiap muat ulang data (30 detik), 27 Okt 2026
   const ikD = $("info-kel-isi").querySelector(".ik-lipat");
@@ -2303,7 +2303,7 @@ const nilaiAturTeks = (x, v) => x.t === "ya" ? (v ? x.on : x.off) : x.t === "pil
 // "Dipakai oleh" untuk profil dan tahapan: kelompok (beserta jumlah anggotanya) dan siswa yang dipilih langsung
 // Tahapan yang memakai profil ini di salah satu langkahnya (13 Okt 2026).
 const tahapanProfil = (id) => { const n = JALUR.filter((j) => j.profil_dasar === id || j.langkah.some((l) => l.profil === id) || (j.akhir === "lanjut" && j.profil_lanjut === id)).map((j) => `"${j.nama}"`); return n.length ? `tahapan ${n.join(", ")}` : ""; };
-const dipakaiTeks = (kel, nKel, nSiswa) => [kel.length ? `kelompok ${kel.join(", ")} (${nKel} siswa)` : "", nSiswa ? `${nSiswa} siswa dipilih langsung` : ""].filter(Boolean).join(" · ");
+const dipakaiTeks = (kel, nKel, nSiswa) => [kel.length ? `rombel ${kel.join(", ")} (${nKel} siswa)` : "", nSiswa ? `${nSiswa} siswa dipilih langsung` : ""].filter(Boolean).join(" · ");
 
 async function muatProfil(diam) {
   try { const r = await rpc("lit_profil_daftar", { p_pin: PIN }); PROFIL = r.profil; PROFIL_KEL = r.kelompok || {}; TAHAPAN_KEL = r.tahapan || {}; }
@@ -2494,10 +2494,10 @@ function aturanBerlakuHtml(A) {
     : t.asal === "kelompok" ? `"${t.nama}"${t.selesai ? " (sudah dituntaskan)" : ""}` : "Urutan Tahapan Level";
   const sel = (judul, isi, jenis, ket) => `<div class="ab-ring"><small>${judul}</small><b>${esc(isi)}</b><span class="ab-asal a-${jenis}">${esc(ket)}</span></div>`;
   return `<div class="ab-ringkas">
-      ${sel("Tahapan", tahapan, t.asal, t.asal === "kelompok" ? "kelompok " + t.kelompok : t.asal)}
+      ${sel("Tahapan", tahapan, t.asal, t.asal === "kelompok" ? "rombel " + t.kelompok : t.asal)}
       ${pTah ? sel("Profil tahapan", asalProfil(pTah), "tahapan", pTah.startsWith("sesudah") ? "sesudah tahapan" : (pTah.match(/langkah \d+/) ||["tahapan"])[0]) : ""}
       ${sel("Profil siswa", pSiswa ? asalProfil(pSiswa) : "Tidak ada", pSiswa ? "siswa" : "umum", pSiswa ? "siswa" : "—")}
-      ${sel("Aturan dasar", pKel ? asalProfil(pKel) : "Pengaturan Umum", pKel ? asalJenis(pKel) : "umum", pKel ? (pKel.startsWith("kelompok") ? pKel.replace(/\s*\(.*$/, "") : "tahapan") : "umum")}
+      ${sel("Aturan dasar", pKel ? asalProfil(pKel) : "Pengaturan Umum", pKel ? asalJenis(pKel) : "umum", pKel ? (pKel.startsWith("kelompok") ? pKel.replace(/\s*\(.*$/, "").replace(/^kelompok/, "rombel") : "tahapan") : "umum")}
     </div>
     <div class="ab-grup">${ATUR_KHUSUS.map((g) => `<div><div class="ab-judul">${g.g}</div>${g.f.map((x) => { const j = asalJenis(as[x.k]);
       return `<div class="ab-isi ${j !== "umum" ? "khusus" : ""}"><span><small>${x.l}</small><b>${esc(nilaiAturTeks(x, A.atur[x.k]))}</b></span><span class="ab-asal a-${j}" title="${esc(as[x.k] || "Pengaturan Umum")}">${j}</span></div>`; }).join("")}</div>`).join("")}</div>`;
@@ -2592,7 +2592,7 @@ function bukaEditorJalur(j) {
       <div class="jl-form-kepala"><div class="ds-sub-judul">Tahapan khusus</div><h2>${j ? "Ubah tahapan" : "Tahapan baru"}</h2>
         <p>Susun level yang harus dilalui siswa beserta aturannya. Rombel yang memakai tahapan ini mengikuti aturan di sini, mis. Level 1 = 50 soal, Level 2 dst = 10 soal.</p></div>
 
-      <section class="jl-bagian"><div class="jl-bagian-judul"><span class="jl-bulat">1</span><div><b>Nama tahapan</b><small>Nama yang mudah dikenali, mis. tujuan dan kelompoknya.</small></div></div>
+      <section class="jl-bagian"><div class="jl-bagian-judul"><span class="jl-bulat">1</span><div><b>Nama tahapan</b><small>Nama yang mudah dikenali, mis. tujuan dan rombelnya.</small></div></div>
         <input type="text" id="jl-nama" maxlength="80" placeholder="mis. Persiapan TKA Bertahap" value="${esc(S.nama)}"></section>
 
       <section class="jl-bagian"><div class="jl-bagian-judul"><span class="jl-bulat">2</span><div><b>Aturan dasar</b><small>Berlaku di semua langkah, kecuali isian yang diatur profil langkah. Pengganti profil rombel.</small></div></div>
@@ -2820,7 +2820,7 @@ function catatanOtomatis(D) {
   const aktif14 = h.filter((x) => (Date.now() - new Date(x.tanggal)) / 86400000 <= 14).length, p2 = hadirPertemuan(D, 60, 2);
   c.push(!akhir ? "Belum berlatih dalam 2 bulan terakhir."
     : p2 && p2.total ? `Berlatih di ${p2.hadir} dari ${p2.total} pertemuan terakhir; terakhir berlatih ${tglTeks(akhir)}.`
-    : `Berlatih ${aktif14} kali dalam 2 minggu terakhir; terakhir ${tglTeks(akhir)}. (Kelompoknya belum berjadwal, jadi belum bisa dihitung per pertemuan.)`);
+    : `Berlatih ${aktif14} kali dalam 2 minggu terakhir; terakhir ${tglTeks(akhir)}. (Rombelnya belum berjadwal, jadi belum bisa dihitung per pertemuan.)`);
   if (nJ) c.push(`Seluruhnya ${nJ} soal dijawab, ${Math.round(100 * nB / nJ)}% benar.`);
   return c;
 }
@@ -2939,7 +2939,7 @@ function gambarSiswa() {
       [nJ ? Math.round(100 * nB / nJ) + "%" : "–", `akurasi (${nJ} soal)`, "akurasi", !nJ ? "" : nB / nJ >= .8 ? "baik" : nB / nJ >= .6 ? "emas" : "buruk"],
       [nB ? lamaTeks(rata) : "–", "rata-rata per soal benar", "waktu"],
       ...(() => { const p = hadirPertemuan(D, 60);
-        return [p && p.total ? [`${p.hadir}/${p.total}`, "pertemuan diikuti sejak kelompoknya mulai", "aktif"] : [D.harian.length, "kali berlatih (2 bulan terakhir)", "aktif"]]; })(),
+        return [p && p.total ? [`${p.hadir}/${p.total}`, "pertemuan diikuti sejak rombelnya mulai", "aktif"] : [D.harian.length, "kali berlatih (2 bulan terakhir)", "aktif"]]; })(),
       [p && !p.selesai ? Math.max(1, p.percobaan) : "–", "percobaan level sekarang", "ulang", p && p.percobaan >= 3 ? "buruk" : ""],
     ])}</div>
     ${ATURAN_SISWA ? (() => { const khusus = Object.keys(ATURAN_SISWA.asal || {}).length;
@@ -3175,7 +3175,7 @@ const IKON = {
 };
 const SEKSI = [
   { ikon: "layar", judul: "Halaman Latihan", ket: "Siapa yang boleh masuk dan apa yang dilihat siswa.", baris: [
-    { k: "mandiri", umum: true, jenis: "ya", l: "Latihan mandiri di luar sesi rombel", s: "Bila dimatikan, siswa hanya bisa masuk saat guru membuka sesi kelompoknya (dengan kode akses). Latihan mandiri tidak memakai kode akses dan tidak diawasi keluar halamannya.", on: "Boleh", off: "Hanya saat sesi" },
+    { k: "mandiri", umum: true, jenis: "ya", l: "Latihan mandiri di luar sesi rombel", s: "Bila dimatikan, siswa hanya bisa masuk saat guru membuka sesi rombelnya (dengan kode akses). Latihan mandiri tidak memakai kode akses dan tidak diawasi keluar halamannya.", on: "Boleh", off: "Hanya saat sesi" },
     { k: "tampil_kunci", jenis: "ya", l: "Tampilkan jawaban benar saat siswa salah", s: "Bila dimatikan, siswa hanya diberi tahu jawabannya belum tepat (beserta saran bila kesalahannya dikenali).", on: "Ditampilkan", off: "Disembunyikan" },
     { k: "bila_salah", jenis: "pilih", l: "Bila jawaban salah", s: "Berlaku untuk setiap nomor di level yang sedang dikerjakan.",
       pilih: [["lanjut", "Lanjut nomor berikutnya", "Setiap nomor dijawab sekali. Level tuntas setelah nomor terakhir, selama salahnya tidak melewati batas salah"], ["ulang", "Ulangi sampai benar", "Jawaban salah diganti soal baru di nomor yang sama; nomor maju hanya bila benar"]] },
@@ -3192,7 +3192,7 @@ const SEKSI = [
   ] },
   { ikon: "jam", judul: "Sesi", ket: "Lama satu kali latihan. Siswa baru selalu mulai dari Bagian A tingkat pertama.", baris: [
     { k: "durasi_menit", jenis: "angka", satuan: "menit", min: 5, maks: 180, l: "Lama satu sesi", s: "Bawaan lama sesi saat guru membuka sesi rombel (siswa selesai bersama sesi rombel), dan lama satu kali latihan mandiri. Saat masuk lagi siswa melanjutkan dari nomor terakhirnya." },
-  ], catatan: "Ingin satu tingkat, satu rombel, atau beberapa siswa mulai dari tingkat dan level tertentu? Buka <b>Sesi Kegiatan</b>, saring tingkat/kelompok, centang siswanya, lalu di bilah bawah pilih <b>Tahapan umum</b> dan <b>Mulai dari</b>. Centang <i>hanya yang belum pernah masuk</i> agar siswa yang sudah maju tidak tergeser. Untuk satu siswa juga bisa lewat <b>Analisis siswa → Pindahkan posisi</b>." },
+  ], catatan: "Ingin satu tingkat, satu rombel, atau beberapa siswa mulai dari tingkat dan level tertentu? Buka <b>Sesi Kegiatan</b>, saring tingkat/rombel, centang siswanya, lalu di bilah bawah pilih <b>Tahapan umum</b> dan <b>Mulai dari</b>. Centang <i>hanya yang belum pernah masuk</i> agar siswa yang sudah maju tidak tergeser. Untuk satu siswa juga bisa lewat <b>Analisis siswa → Pindahkan posisi</b>." },
 ];
 const SEMUA_ATUR = SEKSI.flatMap((s) => s.baris);
 
@@ -3238,7 +3238,7 @@ function gambarAtur() {
   const kel = ATUR_KEL, a = kel ? { ...kel.bawaan, ...kel.aturan } : G.atur, boleh = PERAN === "admin";
   $("atur-ket").innerHTML = kel
     ? `Berlaku untuk seluruh siswa <b>${esc(kel.kelompok)}</b> (${kel.n_siswa} siswa), <b>kecuali</b> siswa yang diberi aturan sendiri di <a href="#" id="ke-khusus">Pengaturan &amp; Tahapan Khusus</a>. Isian yang belum diubah mengikuti bawaan sekolah. Setiap perubahan langsung tersimpan.`
-    : PERAN === "admin" ? `Berlaku untuk <b>semua rombel</b>, kecuali yang diatur guru di Pengaturan &amp; Tahapan Khusus (untuk seluruh kelompoknya atau siswa tertentu). Setiap perubahan langsung tersimpan.`
+    : PERAN === "admin" ? `Berlaku untuk <b>semua rombel</b>, kecuali yang diatur guru di Pengaturan &amp; Tahapan Khusus (untuk seluruh rombelnya atau siswa tertentu). Setiap perubahan langsung tersimpan.`
     : `Diatur admin untuk <b>semua rombel</b>; di sini Anda hanya dapat melihatnya. Untuk aturan atau tahapan rombel Anda, gunakan <a href="#" id="ke-khusus">Pengaturan &amp; Tahapan Khusus</a>.`;
   if ($("ke-khusus")) $("ke-khusus").onclick = (e) => { e.preventDefault(); bukaTab("jalur"); };
   ringkasAtur(a);

@@ -27,7 +27,7 @@ const bool01 = (v) => v == null ? null : v ? 1 : 0;
    oleh, sekolah, berkas, dan jumlah baris tiap tabel bertahap (n_<tabel>). */
 const ARSIP_APLIKASI = {
   matdas: {
-    rpc: "lit_arsip_ambil", awalan: "arsip_matdas",
+    rpc: "lit_arsip_ambil", awalan: "arsip_literasi",
     skema: `
 create table info (kunci text primary key, nilai text);
 create table siswa (nisn text primary key, nis text, nama text, kelas text, rombel text);

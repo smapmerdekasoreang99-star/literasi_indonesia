@@ -41,7 +41,7 @@ td.soal-sel { white-space: nowrap; }
 <main class="bungkus lebar">
   <section class="kartu pilih-berkas">
     <h1 style="margin:0">Buka berkas arsip</h1>
-    <p style="margin:0">Pilih berkas arsip semester (<code>.sqlite</code>) yang diunduh admin, mis. <code>arsip_matdas_2026-2027-1.sqlite</code> , <code>arsip_english_reading_…</code>, atau <code>arsip_tryout_…</code>.</p>
+    <p style="margin:0">Pilih berkas arsip semester (<code>.sqlite</code>) yang diunduh admin, mis. <code>arsip_literasi_2026-2027-1.sqlite</code> , <code>arsip_english_reading_…</code>, atau <code>arsip_tryout_…</code>.</p>
     <input type="file" id="berkas" accept=".sqlite,.db,application/vnd.sqlite3,application/x-sqlite3" aria-label="Pilih berkas arsip">
     <p class="catatan-privasi">Berkas dibaca di perangkat ini saja dan tidak dikirim ke mana pun. Halaman ini bisa dipakai tanpa internet bila sudah pernah dibuka (atau disimpan bersama folder <code>assets</code>).</p>
     <p id="pesan" class="pesan hidden"></p>
@@ -51,11 +51,11 @@ td.soal-sel { white-space: nowrap; }
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="config.js?v=1"></script>
-<script src="assets/umum.js?v=1"></script>
+<script src="assets/umum.js?v=2"></script>
 <script src="assets/simpan.js?v=1"></script>
 <script src="assets/kepala-excel.js?v=1"></script>
 <script src="assets/excel.js?v=4"></script>
-<script src="assets/arsip.js?v=1"></script>
+<script src="assets/arsip.js?v=2"></script>
 <script>
 "use strict";
 let DB = null, INFO = {}, PILIH = null, HAL = 0;
